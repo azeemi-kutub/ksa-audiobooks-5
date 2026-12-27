@@ -8,3 +8,4 @@ The voice is computer generated.
 - خطباتِ خواجہ شمس الدین عظیمی (جلد سوم) (`khutbat-azeemi-3/`), 25 chapters
 - حضرات کے مسائل (`hazraat-ke-masail/`), 368 chapters
 - اسلوب (`usloob/`), 127 chapters
+- روحانی ڈاک (جلد سوم) (`roohani-daak-3/`), 263 chapters
