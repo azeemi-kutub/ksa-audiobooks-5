@@ -9,3 +9,4 @@ The voice is computer generated.
 - حضرات کے مسائل (`hazraat-ke-masail/`), 368 chapters
 - اسلوب (`usloob/`), 127 chapters
 - روحانی ڈاک (جلد سوم) (`roohani-daak-3/`), 263 chapters
+- روحانی ڈاک (جلد چہارم) (`roohani-daak-4/`), 303 chapters
