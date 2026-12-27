@@ -4,3 +4,4 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - خطباتِ خواجہ شمس الدین عظیمی (جلد اول) (`khutbat-azeemi-1/`), 26 chapters
+- خطباتِ خواجہ شمس الدین عظیمی (جلد دوم) (`khutbat-azeemi-2/`), 34 chapters
