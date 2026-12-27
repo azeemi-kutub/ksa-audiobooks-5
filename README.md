@@ -1,0 +1,6 @@
+# Urdu audiobooks of Khawaja Shamsuddin Azeemi
+
+Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the books can be read and heard.
+The voice is computer generated.
+
+- خطباتِ خواجہ شمس الدین عظیمی (جلد اول) (`khutbat-azeemi-1/`), 26 chapters
